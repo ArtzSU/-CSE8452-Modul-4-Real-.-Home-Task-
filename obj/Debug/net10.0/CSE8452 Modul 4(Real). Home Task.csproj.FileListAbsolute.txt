@@ -1,0 +1,14 @@
+/home/artz/CSE8452/CSE8452 Modul 4(Real). Home Task/bin/Debug/net10.0/CSE8452 Modul 4(Real). Home Task
+/home/artz/CSE8452/CSE8452 Modul 4(Real). Home Task/bin/Debug/net10.0/CSE8452 Modul 4(Real). Home Task.deps.json
+/home/artz/CSE8452/CSE8452 Modul 4(Real). Home Task/bin/Debug/net10.0/CSE8452 Modul 4(Real). Home Task.runtimeconfig.json
+/home/artz/CSE8452/CSE8452 Modul 4(Real). Home Task/bin/Debug/net10.0/CSE8452 Modul 4(Real). Home Task.dll
+/home/artz/CSE8452/CSE8452 Modul 4(Real). Home Task/bin/Debug/net10.0/CSE8452 Modul 4(Real). Home Task.pdb
+/home/artz/CSE8452/CSE8452 Modul 4(Real). Home Task/obj/Debug/net10.0/CSE8452 Modul 4(Real). Home Task.GeneratedMSBuildEditorConfig.editorconfig
+/home/artz/CSE8452/CSE8452 Modul 4(Real). Home Task/obj/Debug/net10.0/CSE8452 Modul 4(Real). Home Task.AssemblyInfoInputs.cache
+/home/artz/CSE8452/CSE8452 Modul 4(Real). Home Task/obj/Debug/net10.0/CSE8452 Modul 4(Real). Home Task.AssemblyInfo.cs
+/home/artz/CSE8452/CSE8452 Modul 4(Real). Home Task/obj/Debug/net10.0/CSE8452 Modul 4(Real). Home Task.csproj.CoreCompileInputs.cache
+/home/artz/CSE8452/CSE8452 Modul 4(Real). Home Task/obj/Debug/net10.0/CSE8452 Modul 4(Real). Home Task.dll
+/home/artz/CSE8452/CSE8452 Modul 4(Real). Home Task/obj/Debug/net10.0/refint/CSE8452 Modul 4(Real). Home Task.dll
+/home/artz/CSE8452/CSE8452 Modul 4(Real). Home Task/obj/Debug/net10.0/CSE8452 Modul 4(Real). Home Task.pdb
+/home/artz/CSE8452/CSE8452 Modul 4(Real). Home Task/obj/Debug/net10.0/CSE8452 Modul 4(Real). Home Task.genruntimeconfig.cache
+/home/artz/CSE8452/CSE8452 Modul 4(Real). Home Task/obj/Debug/net10.0/ref/CSE8452 Modul 4(Real). Home Task.dll
